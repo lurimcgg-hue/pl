@@ -1,0 +1,49 @@
+# ===== Vexel MC =====
+# الألوان: اسم لون (BLUE, RED, GOLD ...) او هيكس (#3B82F6)
+# Colors: color name or hex. Texts support & color codes and &#RRGGBB.
+
+ta:
+  title: "Vexel MC"        # النص الأعلى / top text
+  title-color: "BLUE"      # لون النص الأعلى
+  subtitle-color: "WHITE"  # لون نص الأمر الافتراضي
+  fade-in: 10              # ticks (20 = 1s)
+  stay: 60
+  fade-out: 20
+  sound:
+    enabled: true
+    name: "entity.experience_orb.pickup"
+    volume: 0.5
+    pitch: 1.0
+
+spawn:
+  delay-seconds: 5
+  sound:
+    name: "entity.experience_orb.pickup"
+    volume: 0.6
+    base-pitch: 0.6   # نغمة اول ثانية
+    pitch-step: 0.3   # الزيادة كل ثانية
+
+antispam:
+  default-enabled: true
+  cooldown-seconds: 3
+  max-same-messages: 3
+
+messages:
+  no-permission: "&9ꜱʏꜱᴛᴇᴍᴠᴇxᴇʟ&f» &cʏᴏᴜ ᴅᴏ ɴᴏᴛ ʜᴀᴠᴇ ᴘᴇʀᴍɪꜱꜱɪᴏɴ ᴛᴏ ᴡʀɪᴛᴇ ᴛʜɪꜱ."
+  players-only: "&9ꜱʏꜱᴛᴇᴍᴠᴇxᴇʟ&f» &cᴏɴʟʏ ᴘʟᴀʏᴇʀꜱ ᴄᴀɴ ᴜꜱᴇ ᴛʜɪꜱ."
+  ta-usage: "&9ꜱʏꜱᴛᴇᴍᴠᴇxᴇʟ&f» &cᴜꜱᴀɢᴇ: /ta <text>"
+  plugins-hidden: "&9ꜱʏꜱᴛᴇᴍᴠᴇxᴇʟ&f» &aᴘʟᴜɢɪɴꜱ ʟɪꜱᴛ ɪꜱ ɴᴏᴡ ʜɪᴅᴅᴇɴ"
+  plugins-shown: "&9ꜱʏꜱᴛᴇᴍᴠᴇxᴇʟ&f» &aᴘʟᴜɢɪɴꜱ ʟɪꜱᴛ ɪꜱ ɴᴏᴡ ᴠɪꜱɪʙʟᴇ"
+  spawn-set: "&9ꜱᴘᴡᴀɴᴠᴇxᴇʟ&f» &aꜱᴘᴀᴡɴ ʜᴀꜱ ʙᴇᴇɴ ꜱᴇᴛ"
+  spawn-missing: "&9ꜱᴘᴡᴀɴᴠᴇxᴇʟ&f» &cꜱᴘᴀᴡɴ ɪꜱ ɴᴏᴛ ꜱᴇᴛ ʏᴇᴛ"
+  spawn-unsafe: "&9ꜱᴘᴡᴀɴᴠᴇxᴇʟ&f» &cᴛʜɪꜱ ʟᴏᴄᴀᴛɪᴏɴ ɪꜱ ɴᴏᴛ ꜱᴀꜰᴇ"
+  spawn-busy: "&9ꜱᴘᴡᴀɴᴠᴇxᴇʟ&f» &cʏᴏᴜ ᴀʀᴇ ᴀʟʀᴇᴀᴅʏ ᴛᴇʟᴇᴘᴏʀᴛɪɴɢ"
+  spawn-countdown: "&9ꜱᴘᴡᴀɴᴠᴇxᴇʟ&f» &7ᴛᴇʟᴇᴘᴏʀᴛ ᴀꜰᴛᴇʀ &e{seconds}"
+  spawn-done: "&9ꜱᴘᴡᴀɴᴠᴇxᴇʟ&f» &aᴛᴇʟᴇᴘᴏʀᴛᴇᴅ"
+  spawn-failed: "&9ꜱᴘᴡᴀɴᴠᴇxᴇʟ&f» &cᴛᴇʟᴇᴘᴏʀᴛ ꜰᴀɪʟᴇᴅ"
+  antispam-on: "&9ꜱᴘᴀᴍᴠᴇxᴇʟ&f» &aᴀɴᴛɪꜱᴘᴀᴍ ᴇɴᴀʙʟᴇᴅ"
+  antispam-off: "&9ꜱᴘᴀᴍᴠᴇxᴇʟ&f» &cᴀɴᴛɪꜱᴘᴀᴍ ᴅɪꜱᴀʙʟᴇᴅ"
+  antispam-usage: "&9ꜱᴘᴀᴍᴠᴇxᴇʟ&f» &cᴜꜱᴀɢᴇ: /antispam <on|off>"
+  spam-cooldown: "&9ꜱᴘᴀᴍᴠᴇxᴇʟ&f» &cʏᴏᴜ ᴄᴀɴ ꜱᴇɴᴅ ᴀ ᴍᴇꜱꜱᴀɢᴇ ᴀꜰᴛᴇʀ &e{seconds}"
+  spam-repeat: "&9ꜱᴘᴀᴍᴠᴇxᴇʟ&f» &cʏᴏᴜ ᴄᴀɴɴᴏᴛ ꜱᴇɴᴅ ᴛʜᴇ ꜱᴀᴍᴇ ᴍᴇꜱꜱᴀɢᴇ ᴍᴏʀᴇ ᴛʜᴀɴ &e{max} &cᴛɪᴍᴇꜱ"
+  reloaded: "&9ꜱʏꜱᴛᴇᴍᴠᴇxᴇʟ&f» &aʀᴇʟᴏᴀᴅᴇᴅ"

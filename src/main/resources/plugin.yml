@@ -1,0 +1,70 @@
+name: VexelMC
+version: '1.0.0'
+main: net.vexel.vexelmc.VexelMC
+api-version: '1.21'
+author: Vexel MC
+description: Vexel MC core plugin (titles, plugin hider, spawn, anti-spam)
+
+commands:
+  ta:
+    description: Show a title on every player's screen
+    usage: /ta <text>
+    permission: vexel.ta
+    permission-message: "§9ꜱʏꜱᴛᴇᴍᴠᴇxᴇʟ§f» §cʏᴏᴜ ᴅᴏ ɴᴏᴛ ʜᴀᴠᴇ ᴘᴇʀᴍɪꜱꜱɪᴏɴ ᴛᴏ ᴡʀɪᴛᴇ ᴛʜɪꜱ."
+  offpl:
+    description: Hide the plugin list reply
+    usage: /offpl
+    aliases: [offplugin]
+    permission: vexel.plugins
+    permission-message: "§9ꜱʏꜱᴛᴇᴍᴠᴇxᴇʟ§f» §cʏᴏᴜ ᴅᴏ ɴᴏᴛ ʜᴀᴠᴇ ᴘᴇʀᴍɪꜱꜱɪᴏɴ ᴛᴏ ᴡʀɪᴛᴇ ᴛʜɪꜱ."
+  onpl:
+    description: Show the plugin list reply
+    usage: /onpl
+    aliases: [onplugin]
+    permission: vexel.plugins
+    permission-message: "§9ꜱʏꜱᴛᴇᴍᴠᴇxᴇʟ§f» §cʏᴏᴜ ᴅᴏ ɴᴏᴛ ʜᴀᴠᴇ ᴘᴇʀᴍɪꜱꜱɪᴏɴ ᴛᴏ ᴡʀɪᴛᴇ ᴛʜɪꜱ."
+  setspwan:
+    description: Set the server spawn point
+    usage: /setspwan
+    aliases: [vsetspawn]
+    permission: vexel.spawn.set
+    permission-message: "§9ꜱʏꜱᴛᴇᴍᴠᴇxᴇʟ§f» §cʏᴏᴜ ᴅᴏ ɴᴏᴛ ʜᴀᴠᴇ ᴘᴇʀᴍɪꜱꜱɪᴏɴ ᴛᴏ ᴡʀɪᴛᴇ ᴛʜɪꜱ."
+  spwan:
+    description: Teleport to the spawn point
+    usage: /spwan
+    aliases: [vspawn]
+    permission: vexel.spawn.use
+    permission-message: "§9ꜱʏꜱᴛᴇᴍᴠᴇxᴇʟ§f» §cʏᴏᴜ ᴅᴏ ɴᴏᴛ ʜᴀᴠᴇ ᴘᴇʀᴍɪꜱꜱɪᴏɴ ᴛᴏ ᴡʀɪᴛᴇ ᴛʜɪꜱ."
+  antispam:
+    description: Toggle the chat anti-spam
+    usage: /antispam <on|off>
+    permission: vexel.antispam
+    permission-message: "§9ꜱʏꜱᴛᴇᴍᴠᴇxᴇʟ§f» §cʏᴏᴜ ᴅᴏ ɴᴏᴛ ʜᴀᴠᴇ ᴘᴇʀᴍɪꜱꜱɪᴏɴ ᴛᴏ ᴡʀɪᴛᴇ ᴛʜɪꜱ."
+  vexel:
+    description: Vexel MC admin command
+    usage: /vexel reload
+    permission: vexel.admin
+    permission-message: "§9ꜱʏꜱᴛᴇᴍᴠᴇxᴇʟ§f» §cʏᴏᴜ ᴅᴏ ɴᴏᴛ ʜᴀᴠᴇ ᴘᴇʀᴍɪꜱꜱɪᴏɴ ᴛᴏ ᴡʀɪᴛᴇ ᴛʜɪꜱ."
+
+permissions:
+  vexel.ta:
+    description: Use /ta
+    default: op
+  vexel.plugins:
+    description: See the plugin list and use /offpl /onpl
+    default: op
+  vexel.spawn.set:
+    description: Use /setspwan
+    default: op
+  vexel.spawn.use:
+    description: Use /spwan
+    default: true
+  vexel.antispam:
+    description: Use /antispam
+    default: op
+  vexel.antispam.bypass:
+    description: Bypass the anti-spam
+    default: op
+  vexel.admin:
+    description: Use /vexel
+    default: op
